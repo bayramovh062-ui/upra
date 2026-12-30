@@ -6,7 +6,9 @@ Upra is a freelance marketplace where clients and freelancers agree on a contrac
 
 > **Demo project.** There is no payment provider. Every balance, escrow lock and payout is simulated test money, and the UI says so on every screen.
 
-<!-- TODO: add live URLs here after the first deploy: Frontend (Vercel) · API health (Render) · Demo video -->
+**Live demo:** https://upra-seven.vercel.app
+
+**API health:** https://upra.onrender.com/api/health
 
 ---
 
